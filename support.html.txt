@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>サポートページ</title>
+</head>
+<body>
+  <h1>アプリサポート</h1>
+
+  <p>ご利用ありがとうございます。</p>
+
+  <h2>お問い合わせ</h2>
+  <p>メール: your-email@example.com</p>
+
+  <h2>よくある質問</h2>
+  <ul>
+    <li>Q. アプリが動作しない<br>A. 再起動をお試しください。</li>
+  </ul>
+
+  <h2>プライバシーポリシー</h2>
+  <p><a href="https://github.com/SeijiHayashi1108/privacy-policy/blob/main/README.md">
+    プライバシーポリシーはこちら
+  </a></p>
+</body>
+</html>
